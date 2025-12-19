@@ -11,7 +11,7 @@ export default function App() {
     // Мок-результат проверки визы
     const mockResult = {
       visaRequired: true,
-      requirements: ['Паспорт 6 месяцев', 'Виза B1']
+      requirements: ['Паспорт 6 месяцев', 'Виза F-1']
     };
     setVisaInfo(mockResult);
   };
@@ -33,7 +33,7 @@ export default function App() {
             value={citizenship}
             onChange={(e) => setCitizenship(e.target.value)}
           >
-            <option value="">Выберите страну</option>
+            <option value="">Ваше Гражданство</option>
             {COUNTRIES.map((country) => (
               <option key={country} value={country}>
                 {country}
@@ -66,7 +66,7 @@ export default function App() {
           onClick={handleCheckVisa}
           disabled={isButtonDisabled}
         >
-          Проверить визу
+          Запустить проверку
         </button>
 
         {visaInfo && (
